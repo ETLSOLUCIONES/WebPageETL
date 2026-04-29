@@ -37,6 +37,55 @@
     margin-bottom: 50px;
 }
 
+/* Ocultar el input original */
+.btn_hv {
+    position: relative;
+    display: block;
+    margin-bottom: 40px;
+}
+
+.btn_hv input[type="file"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Botón personalizado */
+.custom-file-button {
+    width: 100%;
+    display: inline-block;
+    cursor: pointer;
+    align-items: center;
+    padding: 12px 24px;
+    background-color: var(--file_button_color);
+    color: var(--file_button_text);
+    font-size: 1rem;
+    font-weight: var(--font_weight_semi_bold);
+    border: none;
+    border-radius: var(--box_border_radius_options);
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.custom-file-button:hover {
+    background-color: var(--file_button_hover);
+    box-shadow: 0 0 0 2px var(--background_file_button), 0 0 0 3px var(--second_background_file_button);
+    text-decoration: none;
+}
+
+.file-name {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: var(--pure_white);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
 .sub_footer .content_footer .social_networks {
     display: flex;
     flex-direction: row;

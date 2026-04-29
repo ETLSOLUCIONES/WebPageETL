@@ -688,7 +688,10 @@ export const Text: any = {
                 {name: 'Instagram', Url: 'https://www.instagram.com/etlsoluciones/', img: './assets/socialNetworks/instagram.png'},
                 {name: 'Linkedin', Url: 'https://co.linkedin.com/company/etl-solucionescol', img: './assets/socialNetworks/linkedin.png'}
             ],
-            
+            ButtonFile: {
+                Text: 'Enviar Hoja de Vida',
+                FileDefault: 'Ningún archivo seleccionado...'
+            },
             Title1: "Menu",
             Menu: [
                 'Inicio',

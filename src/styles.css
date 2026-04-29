@@ -41,6 +41,7 @@ body {
     --black: #000000;
     --pure_primary_color: #00B1ED;
     --primary_color: #00B1ED;
+    --file_button_color: #ffff;
     /* Azul primario */
     --secondary_color: #9A61EE;
     /* Morado secundario */
@@ -53,8 +54,13 @@ body {
     --muted_text_color: #1D1E1C;
     /* Texto secundario */
     --hover_color: #00b2edc0;
+    /* Botón de archivo */
+    --file_button_hover: #EDF9FF;
+    --file_button_text: #00B1ED;
+    --background_file_button: #00B1ED;
+    --second_background_file_button: #EDF9FF;
     /* Hover sobre enlaces o botones */
-    --hover_color_footer: #C5D9E4;
+    --hover_color_footer: #EDF9FF;
     /* Hover sobre enlaces o botones */
     --background_form: #C5D9E4;
     /* Fondo del formulario (tema claro) */
@@ -130,6 +136,7 @@ body {
         --withe: #000000;
         --black: #ffff;
         --primary_color: #00B1ED;
+        --file_button_color: #00B1ED;
         /* Azul primario */
         --secondary_color: #9A61EE;
         /* Morado secundario */
@@ -142,6 +149,11 @@ body {
         --muted_text_color: #FFFFFF;
         /* Texto secundario */
         --hover_color: #00b2edc0;
+        /* Botón de archivo */
+        --file_button_hover: #00b2edc0;
+        --file_button_text: #fff;
+        --background_file_button: #0D0E11;
+        --second_background_file_button: #00b2edc0;
         /* Hover sobre enlaces o botones */
         --hover_color_footer: #C5D9E4;
         /* Hover sobre enlaces o botones */
@@ -204,6 +216,28 @@ body {
     box-shadow: 0 0 0 2px var(--background_color), 0 0 0 3px #00b2edc0;
     text-decoration: none;
     color: var(--pure_white);
+}
+
+.custom_button_secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: transparent;
+    color: var(--text_color);
+    font-size: 1rem;
+    font-weight: var(--font_weight_semi_bold);
+    border: none;
+    border-radius: var(--box_border_radius_options);
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.custom_button_secondary:hover {
+    box-shadow: 0 0 0 1px var(--text_color);
+    text-decoration: none;
 }
 
 .button_icon {
